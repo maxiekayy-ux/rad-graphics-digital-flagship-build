@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /checkout/
+Disallow: /secret/
+Disallow: /account/
+Disallow: /search/

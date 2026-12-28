@@ -1,0 +1,13 @@
+const { chromium } = require('playwright');
+(async()=>{const b=await chromium.launch();const p=await b.newPage({viewport:{width:1280,height:800}});
+const errs=[];p.on('pageerror',e=>errs.push(e.message.slice(0,150)));p.on('console',m=>{if(m.type()==='error')errs.push('console:'+m.text().slice(0,120))});
+await p.goto('http://localhost:8081/search/index.html?q=moth',{waitUntil:'networkidle'});
+console.log('search results:',await p.evaluate(()=>[...document.querySelectorAll('main a')].map(a=>a.textContent.trim().slice(0,30)).filter(Boolean).slice(0,12)));
+console.log('search prices/cart:',await p.evaluate(()=>/\$\d|add to cart/i.test(document.querySelector('main').innerText)));
+await p.goto('http://localhost:8081/rad-world/index.html',{waitUntil:'networkidle'});
+console.log('rw buttons:',await p.evaluate(()=>[...document.querySelectorAll('button,[role=button],.rw-hot,[data-rw]')].slice(0,40).map(e=>(e.getAttribute('aria-label')||e.textContent).trim().slice(0,30)+'|'+e.className.toString().slice(0,20))));
+const hs=await p.$$('[data-rw-object],.rw-obj,.rw-hot,[data-hotspot]');console.log('hotspots',hs.length);
+await p.screenshot({path:'shots/v6-rw.png'});
+console.log('rw text:',await p.evaluate(()=>/\$\d|add to cart|cart/i.test(document.body.innerText)));
+console.log(JSON.stringify(errs));
+await b.close();})();
