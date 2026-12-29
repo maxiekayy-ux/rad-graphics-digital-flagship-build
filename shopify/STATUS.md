@@ -21,3 +21,11 @@
 
 ## Site (this repo)
 - Rad Club now shows the Daily Groove streak.
+
+## Update 29 Dec
+- Hero now uses the stag beetle + moth artwork (desktop and mobile checked).
+- Banner and footer wording fixed.
+- Main menu changed to Shop / Contact (store data, live immediately).
+- Placeholder tee lists removed from cart and 404 pages (re-add once products are active).
+- All theme changes above are committed but NOT published.
+- Product pages not visually checked: draft products cannot be previewed.
