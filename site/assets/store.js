@@ -15,7 +15,12 @@
     });
     rootEl.querySelectorAll('[data-price-slug]').forEach(function (el) {
       var p = prods[el.getAttribute('data-price-slug')];
-      if (p && p.price) { el.textContent = p.price; el.hidden = false; }
+      if (p && p.onSale && p.from > 0 && cfg.currency) {
+        try {
+          el.textContent = 'From ' + new Intl.NumberFormat('en', { style: 'currency', currency: cfg.currency, maximumFractionDigits: 0 }).format(p.from);
+          el.hidden = false;
+        } catch (e) { /* unknown currency code: show no price */ }
+      }
     });
   }
   apply(document);
