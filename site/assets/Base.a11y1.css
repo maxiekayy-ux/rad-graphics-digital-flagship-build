@@ -83,3 +83,5 @@
 /*fix13*/header a,.nav a,.site-header a{white-space:nowrap}@media(max-width:480px){header .mono,.site-header .mono{font-size:.7rem;letter-spacing:.04em}}
 /*fix14*/.mt-dn{display:block;font-style:normal;font-size:.8rem;margin-top:.25rem;opacity:.85}.mt-card.is-gold .mt-front{box-shadow:inset 0 0 0 3px #e0a526,0 0 14px 3px rgba(224,165,38,.75);background:linear-gradient(135deg,#fff3c9,#fbe08a 55%,#fff3c9);background-size:200% 200%;animation:mtgold 2.4s linear infinite}.mt-card[data-d].is-gold .mt-front{background:#26252a}@keyframes mtgold{to{background-position:200% 0}}@media(prefers-reduced-motion:reduce){.mt-card.is-gold .mt-front{animation:none}}
 /*fix14b*/.mt-tools{display:flex;gap:8px;justify-content:flex-end;margin:0 0 var(--s-3)}
+
+.btn.is-soon{background:transparent;color:inherit;border:1px dashed currentColor;opacity:.7;cursor:default;pointer-events:none}
