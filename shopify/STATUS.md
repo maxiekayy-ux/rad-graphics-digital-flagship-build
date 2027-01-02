@@ -29,3 +29,19 @@
 - Placeholder tee lists removed from cart and 404 pages (re-add once products are active).
 - All theme changes above are committed but NOT published.
 - Product pages not visually checked: draft products cannot be previewed.
+
+## Update 2 Jan 2027
+Store (read from Shopify on 2 Jan):
+- Gelato is connected. Class Is Perched Tee arrived from Gelato: Active, 23 variants, NT$1,060 to NT$1,390.
+- The 21 older tees are still drafts at price 0. Nine more tees exist in Gelato but are not in Shopify yet.
+- Store is still named "My Store" and charges in TWD. Payments and the store password are unverified.
+
+Website (this repo, merged to main, not deployed):
+- The store address is one setting: `site/assets/site-config.js` (`storeUrl`, `currency`).
+- Only tees marked `onSale: true` there get a working Buy button, and only Class Is Perched Tee is marked. Every other tee shows "Coming soon".
+- Dashery links and wording removed. Class Is Perched Tee has its own page and shop card, with "From NT$1,060" from the config.
+- The new logo is merged (favicon and header mark).
+
+To put the next tee on sale: publish it from Gelato to Shopify, then set `onSale: true` and `from` for it in the config and add its page.
+
+Waiting on Maxine: rename the store and switch to USD, payments, remove the store password, refund/shipping/terms policies, then a domain for the site.
