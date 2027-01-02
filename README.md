@@ -1,7 +1,7 @@
 # Rad Graphics digital flagship build
 
 A luxury-retro storefront for Rad Graphics: a static site, a small arcade, and a social content kit.
-Buying always happens on the real print-on-demand store (Dashery). The site itself takes no payments.
+Buying always happens on the Shopify store (printed and shipped by Gelato). The site itself takes no payments. The store address and which tees are on sale live in `site/assets/site-config.js`.
 
 ## Layout
 
@@ -21,4 +21,4 @@ Buying always happens on the real print-on-demand store (Dashery). The site itse
 
 ## Still to do (needs the owner)
 
-Real Dashery product URLs and prices, deploy and domain, newsletter provider, social links, real fabric and size details, and real photos of a sample shirt.
+Prices, deploy and domain, newsletter provider, social links, real fabric and size details, and real photos of a sample shirt.
